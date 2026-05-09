@@ -1,0 +1,20 @@
+[package]
+name = "PDFOrganizer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dirs = "6.0.0"
+crossterm = "0.29.0"
+image = "0.25.10"
+pdfium-render = "0.9.1"
+ratatui = "0.30.0"
+ratatui-image = { version = "10.0.8", default-features = false, features = ["crossterm", "image-defaults"] }
+rfd = "0.17.2"
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.140"
+
+[build-dependencies]
+flate2 = "1.1.2"
+tar = "0.4.44"
+ureq = "2.12.1"
